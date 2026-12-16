@@ -1,7 +1,7 @@
 # 宜大永續農業資訊網
 
-國立宜蘭大學有機產業發展中心的公開前端試閱站。[網站測試中](https://yikueiagri.github.io/niuorganic/)
+國立宜蘭大學有機產業發展中心的前端試閱版。[網站測試中](https://yikueiagri.github.io/niuorganic/)
 
-`site/` 存放核准發布的網頁與公開課程資料。`site/release-manifest.json` 記錄版本識別及各檔案的 SHA-256。發布流程會核對網站路徑及該清單。
+GitHub Pages 以 `main` 分支根目錄的靜態檔提供網站。 `release-manifest.json` 記錄部署路徑、版本與檔案 SHA-256。此版提供查課介面、網站導覽與各專區瀏覽，場次資訊依後續公告提供。
 
-新版成品推送到 `main` 後，從 Actions 執行 **Publish approved static website**。公開站的原始碼在宜大永續農業資訊網工作區維護。課程收件、審核及網站內容管理由工作台處理。
+前端原始碼和承辦工作台在開發工作區維護。更新成品時請用 `/niuorganic/` 建置並核對版本檔。

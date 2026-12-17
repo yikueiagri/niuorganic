@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "ecdfcb57ba1be7e133f17871489abdeccefbbe117acbcfc3fe853d9e669430b0",
-  "publishedAt": "2026-12-17T10:25:15.078Z",
+  "version": "2590a8e7050650fc72a0b81963311ead86b007919d6422b754bcab0f0553f9a2",
+  "publishedAt": "2026-12-17T10:55:12.314Z",
   "site": {
     "revision": 1,
     "publishedAt": null,
@@ -241,7 +241,7 @@
           },
           {
             "id": "data",
-            "label": "產銷履歷與數據",
+            "label": "農業數據與填報工具",
             "group": "fieldwork",
             "footer": true,
             "enabled": true

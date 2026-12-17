@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "c52d52d4fa9cf540822f7a1519958177636acfa36e9187ceeefce3a74d0c26ae",
-  "buildId": "b4f633e31f2b4e76f398442e05c7dab9de3e0f956b752fab0e4cca449bbac3d3",
+  "version": "ecdfcb57ba1be7e133f17871489abdeccefbbe117acbcfc3fe853d9e669430b0",
+  "buildId": "65f55d4092c94a013a259af109380e5ee253149f8c445713e18d9330ba9e5f15",
   "base": "/niuorganic/",
   "siteUrl": "https://yikueiagri.github.io/niuorganic/",
   "testing": true,
-  "layoutPreview": true,
-  "publishedAt": "2026-12-16T15:47:58.934Z",
+  "layoutPreview": false,
+  "publishedAt": "2026-12-17T10:25:15.078Z",
   "siteRevision": 1,
   "sitePublishedAt": null,
-  "courseCount": 0,
+  "courseCount": 12,
   "files": [
     {
       "path": ".nojekyll",
@@ -19,42 +19,42 @@
     {
       "path": "404.html",
       "size": 2433,
-      "sha256": "56c166340acc98c9428bf18f7d5491b3ece7565b7689d8bfdc6c4f1209a10641"
+      "sha256": "8833bef249fb748ed3e7dea5bcc0b6a0a5f500297e5eafe0ec3a18136c94433e"
     },
     {
-      "path": "assets/arrow-up-right-B8AkTmI9.js",
+      "path": "assets/arrow-right-DtxSm5EU.js",
+      "size": 338,
+      "sha256": "2fa1dd5be08afd03409033c62306a19a5d32685edd1b55a75893e567ceaa15a4"
+    },
+    {
+      "path": "assets/arrow-up-right-CkpxTdYd.js",
       "size": 340,
-      "sha256": "889e9624434dbf43e17bf07a626ca321d22bcda893130586cf57f74163409eb7"
+      "sha256": "2a1d09a9858b14f39653dea9c5119b50e8e52b60f751cbad92542f1785bb0a1a"
     },
     {
-      "path": "assets/book-open-D2ZbtRdZ.js",
+      "path": "assets/book-open-DyzM1xEY.js",
       "size": 452,
-      "sha256": "78d3430240f0338dc2b7cbc1a87de9ca831beff9c6aecb9815235daf8da0b561"
+      "sha256": "d2c5fc18bb9e6e6ed8867da472a0c0af35505f348881ff9b67524940bd03513e"
     },
     {
-      "path": "assets/calendar-days-Cp1tnuVU.js",
+      "path": "assets/calendar-days-Cc1hlDfP.js",
       "size": 667,
-      "sha256": "d22167cc276117c8178ef702d44e36c208cca15d0a0e79668c454c90f8a49524"
+      "sha256": "68af4544ad074b1eb9e8c975b9751a51daa7f5e7a2d2d5a7ab5a823b8337f39b"
     },
     {
-      "path": "assets/chevron-right-CCM-FL6m.js",
+      "path": "assets/chevron-right-B56rOdO6.js",
       "size": 303,
-      "sha256": "8341e762436a18930a42c563ddf10c605ed9842e14ea5d540873f7b78e1408fa"
+      "sha256": "6aff19818364a3b4fee95e9957cf3e35d73efecc5efd62ac2b55f96f810ec00d"
     },
     {
-      "path": "assets/CourseDetails-Bg0zWdP4.js",
+      "path": "assets/CourseDetails-Crx-XfbU.js",
       "size": 8021,
-      "sha256": "ed0a421be92c5e62240f44e06cb6636dbbc95e75b4f4df948de2ea28ac347f90"
+      "sha256": "78d8670445fe36a963029a0c82c08445478bd4e418ce15a75c10636460e21800"
     },
     {
-      "path": "assets/Courses-8GE0hwpL.js",
+      "path": "assets/Courses-BFnz00PS.js",
       "size": 6224,
-      "sha256": "528664a3b5a778b17f8e3bc3d197af10cb7589f9d5bb8539c3874581662dbc08"
-    },
-    {
-      "path": "assets/Courses-BOgAu2w1.js",
-      "size": 12900,
-      "sha256": "06b723b3c924d2499c5f8e4ed427e610f56653a81d7158c5a9547ec56762bd2f"
+      "sha256": "537122cbd9a6c2b8968561bba6329f8331f65ccaf94be2460fd97b8b1a94a0e3"
     },
     {
       "path": "assets/Courses-BPNGAEyw.css",
@@ -62,14 +62,24 @@
       "sha256": "ca98e0f0ac65df62bbf237d09ddf07155d90405da85901e0c31b0e380f564f30"
     },
     {
+      "path": "assets/Courses-DcdAapvt.js",
+      "size": 12934,
+      "sha256": "402c6b3e540f86136b5913947ed98891a730d704a54ad82ba366f2332eda6175"
+    },
+    {
+      "path": "assets/DataCenter-CPlj7lVB.js",
+      "size": 371400,
+      "sha256": "d4f0c4bd187d431d7a91e10d2d71906148d8da339250c7067ad955ee791668d9"
+    },
+    {
       "path": "assets/DataCenter-Cxf_FBqO.css",
       "size": 2853,
       "sha256": "aa9ab945e0c541309cb6137e804e36f3d907ea6e1d2fa098a28a4b4d0383cdcc"
     },
     {
-      "path": "assets/DataCenter-CzfHbPq0.js",
-      "size": 371400,
-      "sha256": "18fad15e0f44560cca4fe8dc045e4978bb6ed12ed6c4de5aa7c2c6f2a0c8bfee"
+      "path": "assets/ExpertInterviews-BAiXayI1.js",
+      "size": 5603,
+      "sha256": "8d4f7750b48d9eeedbdc690a93bc4a007d45cc341ca9b4c280841fe6e0b7c48a"
     },
     {
       "path": "assets/ExpertInterviews-CGtFFd9N.css",
@@ -77,14 +87,14 @@
       "sha256": "c6b194301b9e698e250ea70c3afa5d35df96e4b63ca785ab12266b7e31881d82"
     },
     {
-      "path": "assets/ExpertInterviews-Dsn3PXVI.js",
-      "size": 5603,
-      "sha256": "8d23881914cbd66ad40ebf8b75283445897e6d5a5b3d219beb07e876fc2de19f"
-    },
-    {
       "path": "assets/field-tractor-CCBmSqRj.webp",
       "size": 28120,
       "sha256": "15198056678374948e90d170190202ab9d666929bf75ff87ca162af7408a5392"
+    },
+    {
+      "path": "assets/GlobalAdvocacy-_8GVM31T.js",
+      "size": 7125,
+      "sha256": "1a0e47e0be6009fc5eeadb7989d9a236a0bc81711cef691ab84cdd98e6e054cd"
     },
     {
       "path": "assets/GlobalAdvocacy-D59Unzbu.css",
@@ -92,14 +102,9 @@
       "sha256": "eac1120784f6f0caf8326918d9f7234429dab5bedf76e5742265869fab6d8033"
     },
     {
-      "path": "assets/GlobalAdvocacy-V-PGyJay.js",
-      "size": 7125,
-      "sha256": "e04e134b7135886dcf85b88b03de722acfa5e4c37390944567780bd2a09a6b2a"
-    },
-    {
-      "path": "assets/Home-BW1hrvyN.js",
-      "size": 6666,
-      "sha256": "e2cde698d26cdfef0443db7fb57dcb4d492fe55c4c476ed0a6c78ede748ddf41"
+      "path": "assets/Home-tpJ_Iyia.js",
+      "size": 6737,
+      "sha256": "b666653d4fad8f8f75475df14a9a15dd10930ca668e0cfc1d647f64489e783a8"
     },
     {
       "path": "assets/Home-W7ONvZSw.css",
@@ -107,9 +112,9 @@
       "sha256": "e4d15ce5148b6bafc67b01b959a0a8ea77c68ab8cf63494ceaf519b78049a41f"
     },
     {
-      "path": "assets/index-BK5iDUbh.js",
-      "size": 273759,
-      "sha256": "70844ad07e0d9786269a0ae9de81437e74141e33ab736bd3cd6ed3fd33ae394e"
+      "path": "assets/index-BKJTJRds.js",
+      "size": 275054,
+      "sha256": "65ac0fd5302fe1e81972eb36548d8c19f2d6aa45e0076956b0163e0012aeb776"
     },
     {
       "path": "assets/index-BvHT__GZ.css",
@@ -117,9 +122,9 @@
       "sha256": "da9c149a99925fede6a6511464c5e45106f1d4588aad3d11e913153d01056689"
     },
     {
-      "path": "assets/KnowledgeBase-BKS5kXnT.js",
-      "size": 4841,
-      "sha256": "e206bd3f45827443b668c75a432e5bec1d0030c99a4d8a836e6ee052c5d12e94"
+      "path": "assets/KnowledgeBase-CM5UR1pA.js",
+      "size": 4875,
+      "sha256": "192a2a37bd4e0ca10372c3cd27df4ff6dad493e4c9e97e74cc288cf2cfe24fbc"
     },
     {
       "path": "assets/KnowledgeBase-DSvhp5oE.css",
@@ -127,29 +132,29 @@
       "sha256": "00be8bbb68a0dfc39f739f22b7196e1459bbfdbcf367e885762ea29a8bbeaa60"
     },
     {
-      "path": "assets/map-pin-CZIfrEOM.js",
+      "path": "assets/map-pin-6SZphHcq.js",
       "size": 427,
-      "sha256": "a4bb3f65145de516ef91b17cab7fd2d16df171b179e6937c2dfcc9f6e4d162b4"
+      "sha256": "bf72e1e352ea420b6b510e5999d06180042901d2238225b1fb89e3da86ad87e9"
     },
     {
-      "path": "assets/News-BkQo3IA4.css",
-      "size": 2720,
-      "sha256": "546c4ad6e8943fa2add612c7a4ed9f5f54083bac85c733fead1b726022edeb53"
+      "path": "assets/News-CNGLemUJ.css",
+      "size": 3807,
+      "sha256": "43012f5a6bd4033967e4ee7978b56ceb366e2e741c137c8e2bbee742f73d5ae3"
     },
     {
-      "path": "assets/News-Da0QGHBO.js",
-      "size": 3618,
-      "sha256": "fbb162f388e849c54e77d2e0891b8ac23d93dfefadf4791a95f6b9b0e55f0fca"
+      "path": "assets/News-Du-PhUe9.js",
+      "size": 3711,
+      "sha256": "7135046ea677b47a04b493e93e291fb290754387bf4787772f73530bbbd31b77"
     },
     {
-      "path": "assets/NotFound-DuP7xVGm.js",
+      "path": "assets/NotFound-CYV0fbPD.js",
       "size": 566,
-      "sha256": "0ec85d5105c8a63913f6f9d3bfbf91c7df18bdf8c8d11220aae7ce99c828737d"
+      "sha256": "ee4457a4b72d9882c7ff49307c35d19f6c6885d2cf74e70e95997ad4163de46f"
     },
     {
-      "path": "assets/pagesRelease-DkiolPQN.js",
+      "path": "assets/pagesRelease-CMTfi9o0.js",
       "size": 786,
-      "sha256": "fe49f4aa9c5e0840b93e3bd7895ada6cd4c5884ab82e9751bea4743e99f33837"
+      "sha256": "5073719efd3d58fbffe01937dd34a177d8fdc1dad09eb085ffdd1f49c14bf4fe"
     },
     {
       "path": "assets/redrawn-farmer-CszV5BZG.webp",
@@ -162,19 +167,19 @@
       "sha256": "034e72e236c7f249fce7cfbd74b5c2460c77efce9359e2be2623ca6350202b58"
     },
     {
-      "path": "assets/RegionalInsights-B1xj46ap.js",
-      "size": 9972,
-      "sha256": "8f6d06a9c2a3f5bd5c356f499e0745c805e669071050312216eb3799d19da6d2"
-    },
-    {
       "path": "assets/RegionalInsights-ChvtN7VG.css",
       "size": 4828,
       "sha256": "9ebee1fc0e0df57e77f7085dd7ec58e43602a2f98304acd9d9a8fa324d3a0204"
     },
     {
-      "path": "assets/RegistrationSafety-CBIJzOm0.js",
+      "path": "assets/RegionalInsights-i2Xo7wpC.js",
+      "size": 10006,
+      "sha256": "3993585481ef868cd7f6d9905db42c700902abff93ee5c620d41db573bfee2c5"
+    },
+    {
+      "path": "assets/RegistrationSafety-DnIo_C1Q.js",
       "size": 988,
-      "sha256": "303d2671d410598763cdb8217492dd77dff05dbb866ccc215931119e849757ca"
+      "sha256": "751d75f43ebeac119ec080e25712aaadf49273efbc85519ea3ed7f89c76715a7"
     },
     {
       "path": "assets/RegistrationSafety-mjRCTdbZ.css",
@@ -192,9 +197,9 @@
       "sha256": "c870bddb6b5c638a26056d59b0d3a34bc7c321e43917d1eb6f5f93b0f7c436ad"
     },
     {
-      "path": "assets/search-CUjR0b0R.js",
+      "path": "assets/search-YQLtmteg.js",
       "size": 342,
-      "sha256": "fc7f6bd73e03314ebccff167a396704ecfacb9044a35bb6a9f34b0a3f1ca8be9"
+      "sha256": "ee92f468eca0a3fbff450513a29a4ae6df9ddd0a68007208590eedf48f4eee3a"
     },
     {
       "path": "assets/ServiceArchived-BqAtBD3I.css",
@@ -202,14 +207,9 @@
       "sha256": "274d8dc589ef71588d409a063f6a18de62f7e8e8d4e0bcffda61c4f4f0412cce"
     },
     {
-      "path": "assets/ServiceArchived-K4-Qa4bv.js",
+      "path": "assets/ServiceArchived-C4VBhnrz.js",
       "size": 873,
-      "sha256": "32a01d962be98ebed18bb94b563dd3f09397cef6408a64ac361f03c1f8561be4"
-    },
-    {
-      "path": "assets/SiteInformation-BlRRP_B_.js",
-      "size": 2973,
-      "sha256": "1e16e30a0ed50e751625c71c016430f44ec17ac92dc77cb531d40a233b2f1fcc"
+      "sha256": "3af7bffa5447e9a804a21ec0f2fde927b85c2b234bbdd6cc113aa798b265a0ce"
     },
     {
       "path": "assets/SiteInformation-CDFf-S_L.css",
@@ -217,89 +217,219 @@
       "sha256": "e36b0961147fe3422dc679bbfc43f85d78217bb6de5d93b44d7950825a61a082"
     },
     {
+      "path": "assets/SiteInformation-DqSq1Wtl.js",
+      "size": 2973,
+      "sha256": "2eb3db79b0b07133954ae7f32fe03f075e92209c2a1febb5348fae92e2c3c1ed"
+    },
+    {
       "path": "assets/SiteOpening-BWeLetIW.css",
       "size": 4688,
       "sha256": "26e8ddec90eea7f3ec273568d1ee0ba0db3c5e16b6e24d0ca0a7ea0a400cfbcd"
     },
     {
-      "path": "assets/SiteOpening-DhRIaqSl.js",
-      "size": 8676,
-      "sha256": "62ab313ad7ecb97612013229908da78469f6761b1829470f5fa09f4c6b2021b6"
+      "path": "assets/SiteOpening-DKKBlJJo.js",
+      "size": 8433,
+      "sha256": "a1ff967c1b190ea1fe124c6651a4c316d3bfad54594067e62a216075173e9a90"
     },
     {
-      "path": "assets/sprout-YJoLFRDC.js",
+      "path": "assets/sprout-BnFyX82u.js",
       "size": 482,
-      "sha256": "0cbb4f4e300e8e7b76c9ba2d9affdd7c7fb74a8a64832f61624386737014af5c"
+      "sha256": "7e5a080d8859f7b207954ce095801436b55ac88d474558ba9fd83b0cc6b61131"
     },
     {
-      "path": "assets/StoryGrid-BOVpx0vh.js",
-      "size": 1139,
-      "sha256": "19b01a2d95e78cd68a6bd03710862d92189daf9e62bbb39bd16e5911cd7195ab"
+      "path": "assets/StoryDetails-B3u7zy4x.js",
+      "size": 2289,
+      "sha256": "ee947d67094f4ec673c22a7b67576d3ff2bc594b2becaff12837e8cc8723b647"
     },
     {
-      "path": "assets/StoryGrid-DsKyFl4e.css",
-      "size": 3161,
-      "sha256": "822c8e3117a7938c1a7dc0d7c7a9cdd11719aa9c9b9ea7998efd16992e50b05b"
+      "path": "assets/StoryGrid-CM63O8Ya.js",
+      "size": 1665,
+      "sha256": "143a3a0c38bdec22459d2481b44d880a46fb6dd2d3c24ee1f6a23f2be5b3a1f2"
     },
     {
-      "path": "assets/users-C9ga8BNM.js",
+      "path": "assets/StoryGrid-Ibm2ieYC.css",
+      "size": 3443,
+      "sha256": "5ac69e2c0efb3daebf311e3e4791b7779a010f95d342d185475c3c779e4f8b37"
+    },
+    {
+      "path": "assets/users-qrYUN0jI.js",
       "size": 479,
-      "sha256": "c52ee4df9109b03cd1e1e495448ea10ed5221f9e0763a04174784e1461641ec0"
+      "sha256": "7cf3033dc4f8bca629260f4111855576de8a5b9928e63bcf3d1519f743160696"
     },
     {
       "path": "contact/index.html",
       "size": 3869,
-      "sha256": "7542bfa71ffef9317d320af9aaa93e6cccfa0a6352f795e58fd11b59d705254a"
+      "sha256": "37066eccf5002c50d126e431231cd7aa55611f0bb926d3b10d95015418854695"
     },
     {
       "path": "copyright/index.html",
       "size": 3144,
-      "sha256": "9f78e4e12134741be19ccdaea35cfc9ec11a76ceb44f59ce3aa36e13c2c0d3ba"
+      "sha256": "113673afea02ea763fdb704d97dd554e592111eaa90c08adb538c48ee8b1344c"
+    },
+    {
+      "path": "courses/0c89da63-5116-41f5-860b-10e32934cbff/index.html",
+      "size": 3475,
+      "sha256": "6d84678ad5d6237e3407b60ceaad8ee4a6bd9bccce661de21874726ad9474762"
+    },
+    {
+      "path": "courses/1c4e966d-dd9e-4a0b-83aa-9a609df5d105/index.html",
+      "size": 3467,
+      "sha256": "8df3c782bc1511d892e76cebfb3f3530294dcbc70cdf5db0f29d9b55ba879c24"
+    },
+    {
+      "path": "courses/3fb887b2-9567-4672-884e-bf22043dab21/index.html",
+      "size": 3039,
+      "sha256": "ae15f71d27efc2a8c005291a1e86fb213d0d2274a82b0ae9c406f5f7578013b1"
+    },
+    {
+      "path": "courses/4dadc36c-5540-4a45-886a-07954366d922/index.html",
+      "size": 3323,
+      "sha256": "31c1cfebdb4a0401ae72b0e5fea6da7630be1cc45cdf73138d3571e6308b5bed"
+    },
+    {
+      "path": "courses/5372cc65-83f4-4c51-8552-b6160af4f49a/index.html",
+      "size": 3528,
+      "sha256": "aab2718f60305ce5c0750e76bd19feed8048bc4a21302127fa969dfa0b09f40f"
+    },
+    {
+      "path": "courses/5f4c4f75-2903-49e6-815a-f72a3c35bd26/index.html",
+      "size": 3382,
+      "sha256": "ee07020f7d9c3e50837f1dd6f4287dc3f55db1f2a5f9d8fbc1dfba06a60686c0"
+    },
+    {
+      "path": "courses/7b30b4ae-9439-4f05-8b2e-2f48202164b8/index.html",
+      "size": 3313,
+      "sha256": "6a42f889e879d40ab6173361a37b0b358ea2099f09599517ebd1fe466151d2ca"
+    },
+    {
+      "path": "courses/84efe11b-b1b4-4f3f-8361-7979ef51f166/index.html",
+      "size": 3385,
+      "sha256": "2b33a8325ed89440fa63d6ca9985aa859b487d3f742765fff4080231cb410df8"
+    },
+    {
+      "path": "courses/8adad705-8bf0-450e-8398-1a848725ae83/index.html",
+      "size": 3276,
+      "sha256": "225542630df122924999cb649b8371c1bdafe13d6f185a708e34cd3b641c5d83"
+    },
+    {
+      "path": "courses/8b27db1e-bae6-4c87-8ba5-7c4405afa67f/index.html",
+      "size": 3476,
+      "sha256": "c2de4ec0a3206e3146c3a85da17870aa9c31a83fef175e2ec641339f26dc0488"
+    },
+    {
+      "path": "courses/f96b31c4-00cb-4c63-826b-71aa47e6460e/index.html",
+      "size": 3361,
+      "sha256": "c7795028503bb0d8dc4bc19c28f65f62d9a5626bcbeb7c9bceb9264a0b58a59c"
+    },
+    {
+      "path": "courses/f9d06f09-9c8a-42cb-8cd8-15d1c2699c40/index.html",
+      "size": 3430,
+      "sha256": "4e71dc00b569d107f190692767da2fd56296faf35824db407349b81bf1e87e29"
+    },
+    {
+      "path": "courses/history-biological-control/index.html",
+      "size": 2862,
+      "sha256": "cd924a68d775a3fe2461dbc29b26f7a2bc3d5044088e35a28ca0b52fc9395596"
+    },
+    {
+      "path": "courses/history-dulan/index.html",
+      "size": 2802,
+      "sha256": "acb414b7ff15952de57c311953ab71667225f0fe931d0324333b500f0c67b0b6"
+    },
+    {
+      "path": "courses/history-fengrong/index.html",
+      "size": 2820,
+      "sha256": "33c93f7c80244b72475695f92c11650156da706fde83df6df47956af5270b94a"
+    },
+    {
+      "path": "courses/history-guangfeng/index.html",
+      "size": 2826,
+      "sha256": "e489315187a711c838017a76e6bac015c448a845f88edea945e9eb9972e683bb"
+    },
+    {
+      "path": "courses/history-hualien-city/index.html",
+      "size": 2760,
+      "sha256": "8d231105f9b9b81383c4934cf14486cf758d618c9ccdb3cd81bfb2ae8c00be8b"
+    },
+    {
+      "path": "courses/history-jian/index.html",
+      "size": 2772,
+      "sha256": "a3592eb218f32e26882b9f558beb07f562f55f81484e1df487748266907a02b6"
+    },
+    {
+      "path": "courses/history-nanao/index.html",
+      "size": 2760,
+      "sha256": "ee7c9da5c23562ed3d72d9b5749d45c3113682f50ac4a19f0bd5c5fb44856907"
+    },
+    {
+      "path": "courses/history-niu/index.html",
+      "size": 2798,
+      "sha256": "e6ecaa0fdc0081a3af4c8928e259af4db18da565e3b00943ec17383976a51f05"
+    },
+    {
+      "path": "courses/history-shoufeng/index.html",
+      "size": 2826,
+      "sha256": "9f406e76166d06045ca04162d7c0d9dd71468a127bb06161723dd2263d3e88a5"
+    },
+    {
+      "path": "courses/history-spring-farm/index.html",
+      "size": 2772,
+      "sha256": "1fb92fce6b207151ab3b14d9b0c61220ef34895cc6d3c6900f873a700592e9f1"
+    },
+    {
+      "path": "courses/history-tucheng/index.html",
+      "size": 2802,
+      "sha256": "1bdf58e3a6245b0b16b5444192f89a7f8eb23a0a249fa0f77815fb2eb0c13ae1"
+    },
+    {
+      "path": "courses/history-xinwu/index.html",
+      "size": 2802,
+      "sha256": "d5029eb5a51a69c155e1da5766b8704d720f63d2241e2cc2a6cdbdb3e5951182"
     },
     {
       "path": "courses/index.html",
-      "size": 3059,
-      "sha256": "a54759b88efdb2713edd9e8a7d704ab8a4144bfe3128edef4e60ea92e841ef6a"
+      "size": 6151,
+      "sha256": "68a59690029f563aa3438cbf76661634c7d30a820245b7f56a2deb2583aa78a2"
     },
     {
       "path": "data/index.html",
       "size": 2545,
-      "sha256": "a661c4543b9efb17234b8efbe4403c970942ad2e99a9fbeccaefc3d30c1e0063"
+      "sha256": "8a55f5acd8446d59e6ef82f5a65f033b05fb8cb98120c48cdeb71bae76976f1e"
     },
     {
       "path": "doctor.html",
       "size": 2588,
-      "sha256": "d307192aa259fc755743b9cf4b712b4e953d77d2e0fb12521ae5a736d6b7d237"
+      "sha256": "c2d31f386425b56fa23c3d1d47e81a2745dc38de0ffc99beed1964127943be07"
     },
     {
       "path": "doctor/index.html",
       "size": 2588,
-      "sha256": "d307192aa259fc755743b9cf4b712b4e953d77d2e0fb12521ae5a736d6b7d237"
+      "sha256": "c2d31f386425b56fa23c3d1d47e81a2745dc38de0ffc99beed1964127943be07"
     },
     {
       "path": "global/index.html",
       "size": 2682,
-      "sha256": "bf713046a950815dd7b7eb67c756185200d90c549645b27b42fe029de81f9c9d"
+      "sha256": "eca26667d08e25fa03688823adfa1c779a782c558fe18a9490f4f3ee7704457c"
     },
     {
       "path": "illustrations/index.html",
       "size": 2642,
-      "sha256": "cc850474bae1c4071ae95a24c9f0642112b571b87a770a456be4bfa9140cb9c9"
+      "sha256": "9de2daf46edb265534c11a313c1c9ec6d234c86fb7fcde7a1c4ac9e1a62f1f0d"
     },
     {
       "path": "index.html",
       "size": 2960,
-      "sha256": "432f0f1864d51e09062c3220857845bb8c44d6892b3f7f45f9feef2c094b5837"
+      "sha256": "a9ee6bffb91a394d28a5acbe9ad7a7fb43659f3ea164884f2af2da69c0bd7c50"
     },
     {
       "path": "interviews/index.html",
       "size": 2576,
-      "sha256": "e6c219a7b954a9d6e02dc0518c4b46f4b5b580036f023d5d94b3a7ab9949af4e"
+      "sha256": "4fba9a5a326df7a35676ac5120a7557eb4dc8507b1d612c969f7010dfa8f8854"
     },
     {
       "path": "knowledge/index.html",
       "size": 2654,
-      "sha256": "c8b5c511114239a654d7bc85e021a35ada1b514bc7ca395ae41cd6c8182f35ff"
+      "sha256": "1ff17914096eb6ac2ba690144aa3fe60bbd5273ea2a439fa620e90fbc1a98a01"
     },
     {
       "path": "line-official-qr.png",
@@ -318,28 +448,43 @@
     },
     {
       "path": "news/index.html",
-      "size": 2542,
-      "sha256": "9cc712d4e96fded9465ece9ba353f88417df1e4bd900acb79ae42de675060f37"
+      "size": 3817,
+      "sha256": "6d232809defe5f61fffb2d4010512a5a9e27f98185db8c1709030a58946b87b3"
+    },
+    {
+      "path": "news/organic-farming-public-benefits/index.html",
+      "size": 5716,
+      "sha256": "783ce30b41172b5f8fe3b06ed79a56450d06551b4e69bcf8f2a14e6a8d6422dd"
+    },
+    {
+      "path": "news/vietnam-pgs-smallholders/index.html",
+      "size": 5865,
+      "sha256": "7bcaaaaed1f4568ffda688691499ed4d3668598a16b8a0e7f01883dfa3269beb"
+    },
+    {
+      "path": "news/weekly-menu-low-carbon/index.html",
+      "size": 5849,
+      "sha256": "66a0282c22f4859f8f6d5947a3a2a3ca7de0c8b41b577ddd9123f0fab35e3c7a"
     },
     {
       "path": "privacy/index.html",
       "size": 3577,
-      "sha256": "97f24883331293017fcba927be770458ab2b1f860c29ec399bb92b347f708484"
+      "sha256": "b91581055d066d4f9b38ba7e6ba1f89937a240f1a7f18dae5838fe01f2324602"
     },
     {
       "path": "regions/index.html",
       "size": 2632,
-      "sha256": "dfc0854e24e3e021bdb6a500925f5fb2707a30ed1939f91af51c1673daf9cb41"
+      "sha256": "598dd5ab159c48996d65a2ae5cf52baf58e52dae43658a1c19685a0e2f6f2f10"
     },
     {
       "path": "release.json",
-      "size": 4890,
-      "sha256": "b7ec4e9c2e36d4cedf3f3739b32eb4b784e717d5640655b4d24b485c0c11b77b"
+      "size": 38859,
+      "sha256": "b57cccd28883eac6acebd40784dc1cd4b3ec87053c6ba9316dbafa327cc7f69a"
     },
     {
       "path": "sitemap/index.html",
       "size": 3758,
-      "sha256": "7b551e0b9fb260292f0293c5dd21834b58ccb8542af105987eebaa5f4c6208ac"
+      "sha256": "9d47033e8d5799691477cbd6efcd4abe659876c62f647b87c0e9cef521a2abca"
     }
   ]
 }

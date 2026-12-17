@@ -1,0 +1,28 @@
+import{c as u,z as E,F as g,C as y,m as f,E as m}from"./index-ClKYMEyN.js";/**
+ * @license lucide-react v0.575.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const h=[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"M12 6v6h4",key:"135r8i"}]],L=u("clock-3",h);/**
+ * @license lucide-react v0.575.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const $=[["rect",{width:"14",height:"14",x:"8",y:"8",rx:"2",ry:"2",key:"17jyea"}],["path",{d:"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2",key:"zix9uf"}]],D=u("copy",$);/**
+ * @license lucide-react v0.575.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const A=[["path",{d:"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384",key:"9njp5v"}]],k=u("phone",A);/**
+ * @license lucide-react v0.575.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const b=[["circle",{cx:"12",cy:"8",r:"5",key:"1hypcn"}],["path",{d:"M20 21a8 8 0 0 0-16 0",key:"rfgkzh"}]],S=u("user-round",b);function C(e,a={organization:"有機產業發展中心",contactPhone:"03-9317061",contactEmail:""}){var l;const t=e.availability.code==="cancelled",c=E(e)&&!t,o=t?"課程取消通知":c?"已辦理課程紀錄":"課程資訊";return[`【${a.organization}｜${o}】`,e.title,"",`日期：${y(e.startsAt)}`,`時間：${f(e)}（臺灣時間）`,`地點：${e.venue}`,`地址：${e.address}`,"","課程主題：",...e.topics.map((n,r)=>`${r+1}. ${n}`),"","講師：",...e.speakers.length?e.speakers:["講師資料未列示"],...(l=e.schedule)!=null&&l.length?["","課程流程：",...e.schedule.map(n=>`${m(n.startsAt)}–${m(n.endsAt)} ${n.title}${n.speaker&&n.speaker!=="—"?`｜${n.speaker}`:""}`)]:[],"",t?"本場課程已取消，請留意主辦單位後續公告。":c?"感謝農友與講師的參與，一起累積有機農業的田間經驗。":"課程狀態與受理方式，請以公開課程頁最新公告為準。",`公開課程頁：${g(e)}`,...!t&&!c?["收到可疑的報名或付款通知，請先從公開課程頁查證，或撥 165。"]:[],...a.contactPhone?["洽詢電話："+a.contactPhone]:[],...a.contactEmail?["洽詢信箱："+a.contactEmail]:[]].join(`
+`)}let v=0,i=null;function R(e){const a=document.activeElement instanceof HTMLElement?document.activeElement:null,t=window.getSelection(),c=t?Array.from({length:t.rangeCount},(n,r)=>t.getRangeAt(r).cloneRange()):[],o=document.createElement("textarea");o.value=e,o.setAttribute("aria-label","完整課程貼文"),o.style.cssText="position:fixed;left:-10000px;top:0;",document.body.append(o),o.select();let l=!1;try{l=document.execCommand("copy")}catch{l=!1}if(o.remove(),a==null||a.focus({preventScroll:!0}),t){t.removeAllRanges();for(const n of c)t.addRange(n)}return l}function T(e){i==null||i.close();const a=document.activeElement instanceof HTMLElement?document.activeElement:null,t=document.createElement("dialog");i=t;const c=document.querySelector(".courses-page");c&&t.style.setProperty("--site-text-size",getComputedStyle(c).fontSize);const o=document.createElement("h2");o.id=`course-copy-title-${++v}`,o.textContent="複製完整 LINE 貼文",t.className="course-copy-dialog",t.setAttribute("aria-labelledby",o.id);const l=document.createElement("p");l.textContent="文字已全選。請長按文字或使用複製功能，然後貼到 LINE。";const n=document.createElement("textarea");n.value=e,n.readOnly=!0,n.setAttribute("aria-label","可全選複製的完整課程貼文");const r=document.createElement("button");r.type="button",r.textContent="重新全選文字",r.addEventListener("click",()=>{n.focus(),n.select(),n.setSelectionRange(0,n.value.length)});const d=document.createElement("button");d.type="button",d.textContent="關閉",d.addEventListener("click",()=>t.close()),t.addEventListener("close",()=>{t.remove(),i===t&&(i=null),a==null||a.focus({preventScroll:!0})},{once:!0}),t.append(o,l,n,r,d),document.body.append(t),t.showModal(),n.focus(),n.select(),n.setSelectionRange(0,n.value.length)}async function w(e,a){var c;const t=C(e,a);try{if(!((c=navigator.clipboard)!=null&&c.writeText))throw new Error("Clipboard unavailable.");return await navigator.clipboard.writeText(t),"copied"}catch{return R(t)?"copied":(T(t),"manual")}}function s(e){return e.replace(/\\/g,"\\\\").replace(/\r\n|\r|\n/g,"\\n").replace(/;/g,"\\;").replace(/,/g,"\\,")}function p(e){return new Date(e).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}Z$/,"Z")}function N(e){const a=new TextEncoder,t=[];let c="",o=0;for(const l of e){const n=a.encode(l).length;o+n>75&&(t.push(c),c=" ",o=1),c+=l,o+=n}return t.push(c),t.join(`\r
+`)}function x(e,a=Date.now()){if(E(e,a)||!e.endsAt||Date.parse(e.endsAt)<=Date.parse(e.startsAt))return null;const t=g(e);return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Organic Industry Development Center//Public Courses//ZH-TW","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT",`UID:${s(e.publicId)}@${window.location.hostname}`,`DTSTAMP:${p(new Date(a).toISOString())}`,`DTSTART:${p(e.startsAt)}`,`DTEND:${p(e.endsAt)}`,`SUMMARY:${s(e.title)}`,`LOCATION:${s(`${e.venue} ${e.address}`)}`,`DESCRIPTION:${s(`${e.topics.join("；")}
+講師：${e.speakers.join("、")}
+公開課程頁：${t}
+洽詢：03-9317061`)}`,`URL:${t}`,"BEGIN:VALARM","TRIGGER:-PT24H","ACTION:DISPLAY",`DESCRIPTION:${s(`${e.title} 將於24小時後開始`)}`,"END:VALARM","END:VEVENT","END:VCALENDAR"].map(N).join(`\r
+`)+`\r
+`}function P(e){const a=x(e);if(!a)return;const t=URL.createObjectURL(new Blob([a],{type:"text/calendar;charset=utf-8"})),c=document.createElement("a");c.href=t,c.download=`organic-course-${e.publicId}.ics`,document.body.append(c),c.click(),c.remove(),window.setTimeout(()=>URL.revokeObjectURL(t),1e3)}export{L as C,k as P,S as U,D as a,x as b,w as c,P as d};
